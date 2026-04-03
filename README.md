@@ -1,34 +1,34 @@
-# 📊 Assignment Title
+#  Assignment Title
 
-## 🔍 Problem Statement
+## (1) Problem Statement
 Describe the problem.
 
-## 🎯 Objective
+## (2) Objective
 - Define the goal.
 
-## 📁 Dataset
+## (3) Dataset
 - Source:
 - Features:
 - Size:
 
-## 🧠 Methodology
+## (4) Methodology
 1. Data Preprocessing  
 2. EDA  
 3. Model Building  
 4. Evaluation  
 
-## 📈 Results
+## (5) Results
 - Metrics and insights
 
-## ▶️ How to Run
+## (6) How to Run
 ```bash
 pip install -r requirements.txt
 python main.py
 ```
 
-## 📌 Conclusion
+## (7) Conclusion
 Summarize findings.
 
-## 🙋 Author
+## (8) Author
 - Name:
 - Roll No:
