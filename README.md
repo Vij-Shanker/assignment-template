@@ -1,4 +1,4 @@
-# 📊 Project Title
+# 📊 Assignment Title
 
 ## 🔍 Problem Statement
 Describe the problem.
