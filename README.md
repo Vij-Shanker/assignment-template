@@ -29,6 +29,8 @@ python main.py
 ## (7) Conclusion
 Summarize findings.
 
-## (8) Author
+## (8) Student's details
 - Name:
 - Roll No:
+- UIN:
+- YEAR: TE-AIDS
